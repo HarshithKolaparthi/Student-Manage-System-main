@@ -27,7 +27,7 @@ This is a simple Student Management System built with Spring Boot. It allows you
 
 2.  **Clone the repository:**
     ```bash
-    git clone https://github.com/HEMANTHKUMARANNAM/Student-Manage-System.git
+    git clone https://github.com/HarshithKolaparthi/Student-Manage-System-main
     cd Student-Manage-System
     ```
 
